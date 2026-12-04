@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **T-Mobile** | Summer 2027 Data Science Internship | Frisco Texas | 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ384028?s=gh-awesome-ml-internships-2027) |
+| **T-Mobile** | Summer 2027 Data Science Internship | Frisco Texas | 10h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ384028?s=gh-awesome-ml-internships-2027) |
 | **Graco** | Environment, Health and Safety (EHS) Data Analytics Intern | Dayton, Minnesota, USA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-graco-graco-careers-R0023530?s=gh-awesome-ml-internships-2027) |
 | **Motorola Solutions** | Data Scientist Intern (Summer 2027 Internship Program) | Schaumburg, IL | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71024?s=gh-awesome-ml-internships-2027) |
 | **Oshkosh Corporation** | Supply Chain Data Analytics Intern (Year Round) | Greenville, Wisconsin, United... | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49907?s=gh-awesome-ml-internships-2027) |
