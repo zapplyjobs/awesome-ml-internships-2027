@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Daimler Truck** | Supply Chain Artificial Intelligence & Digital Transformation Intern | Portland, OR US | 16m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dtna-dtna-external-DT-21054?s=gh-awesome-ml-internships-2027) |
-| **Genentech** | 2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure | South San Francisco | 30m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-130847?s=gh-awesome-ml-internships-2027) |
+| **Daimler Truck** | Supply Chain Artificial Intelligence & Digital Transformation Intern | Portland, OR US | 21m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dtna-dtna-external-DT-21054?s=gh-awesome-ml-internships-2027) |
+| **Genentech** | 2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure | South San Francisco | 35m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-130847?s=gh-awesome-ml-internships-2027) |
 | **Woven by Toyota** | Machine Learning Platform Engineer (Internship) | Palo Alto, CA | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/lever-woven-by-toyota-bdfc9bba-b623-4c73-a45e-88341a15bc4c?s=gh-awesome-ml-internships-2027) |
 | **Crowe** | Machine Learning Intern | Chicago, IL | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-crowe-external-careers-R-71005?s=gh-awesome-ml-internships-2027) |
 | **Crowe** | AI Engineering Intern | Chicago IL USA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-crowe-external-careers-R-51782?s=gh-awesome-ml-internships-2027) |
@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Genentech** | 2027 Summer Intern - AI Biology & Translation, Data Science & Statistics | South San Francisco | 30m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131986?s=gh-awesome-ml-internships-2027) |
+| **Genentech** | 2027 Summer Intern - AI Biology & Translation, Data Science & Statistics | South San Francisco | 35m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131986?s=gh-awesome-ml-internships-2027) |
 | **Boston Scientific** | Data Science Engineering Intern | Arden Hills US-MN, United... | 2h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-bostonscientific-563602813638090?s=gh-awesome-ml-internships-2027) |
 | **Red Bull** | 2027 Internship, Summer - Data Science | Morristown, NJ | 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-RedBull-744000167090889?s=gh-awesome-ml-internships-2027) |
 | **Invenergy** | Intern, Applied AI (Enterprise Analytics & AI) | Chicago, IL | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-invenergyllc-invenergycareers-R11904?s=gh-awesome-ml-internships-2027) |
@@ -328,8 +328,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **KLA** | AI/ML Software Engineer - Intern | Ann Arbor, MI | 15m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kla-search-2641701?s=gh-awesome-ml-internships-2027) |
-| **Moderna** | 2027 Co-Op, Technical Development | Norwood, Massachusetts,... | 29m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-modernatx-m-tx-R20404?s=gh-awesome-ml-internships-2027) |
+| **KLA** | AI/ML Software Engineer - Intern | Ann Arbor, MI | 21m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kla-search-2641701?s=gh-awesome-ml-internships-2027) |
+| **Moderna** | 2027 Co-Op, Technical Development | Norwood, Massachusetts,... | 35m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-modernatx-m-tx-R20404?s=gh-awesome-ml-internships-2027) |
 | **Lockheed Martin** | Data Engineer-Intern | Virtual Two, CO | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478360352?s=gh-awesome-ml-internships-2027) |
 | **Lockheed Martin** | Data Engineer- Intern | Colorado Springs, CO | 4h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478360115?s=gh-awesome-ml-internships-2027) |
 | **Red Bull** | 2027 Internship, Summer - Box Office | Harrison, NJ | 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-RedBull-744000167091189?s=gh-awesome-ml-internships-2027) |
@@ -386,7 +386,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Arkansas Blue Cross** | Data Engineer Intern | Little Rock, AR | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-arkbluecross-abcbs-external-careers-R0013896?s=gh-awesome-ml-internships-2027) |
 | **Mill** | Data Infrastructure Intern, Spring 2027 | San Bruno, California | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-mill-4760480005?s=gh-awesome-ml-internships-2027) |
 | **HP Inc** | Product Marketing / Portfolio Strategy Intern : Insight & Strategy (Agentic AI Focus) | Spring, Texas, United States of... | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hp-externalcareersite-UNI4756?s=gh-awesome-ml-internships-2027) |
-| **SharkNinja** | Spring 2027: HR Operations & AI Intern | Needham, MA, United States | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-sharkninjaoperatingllc-4731594006?s=gh-awesome-ml-internships-2027) |
+| **SharkNinja** | Spring 2027: HR Operations & AI Intern | Needham, MA, United States | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-sharkninjaoperatingllc-4731594006?s=gh-awesome-ml-internships-2027) |
 | **RaceTrac** | Fuels and Energy Data and AI Intern | 200 Galleria Parkway SE Suite... | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-racetrac-ssc-R10021038?s=gh-awesome-ml-internships-2027) |
 | **Microsoft** | Applied Science: PhD Internship Opportunities, Turing | Redmond, Washington, United States | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200064449?s=gh-awesome-ml-internships-2027) |
 | **Wayve** | Intern, MEGA | Sunnyvale, California USA | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/ashby-wayve-ccae83b5-3a5e-45d6-8c6c-22b55577d3cb?s=gh-awesome-ml-internships-2027) |
