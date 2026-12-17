@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Intel** | AI/LLM Engineering PhD Intern | US, Oregon, Hillsboro | 3h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-intel-external-JR0290233?s=gh-awesome-ml-internships-2027) |
+| **Intel** | AI/LLM Engineering PhD Intern | US, Oregon, Hillsboro | 4h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-intel-external-JR0290233?s=gh-awesome-ml-internships-2027) |
 | **Applied Materials** | Summer 2027 AI/Machine Learning Engineering Intern- Master's/PhD (Santa Clara, CA) | Santa Clara,CA | 7h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-amat-external-R2635961?s=gh-awesome-ml-internships-2027) |
 | **Planet** | Intern, Machine Learning & AI | San Francisco, CA | 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-planetlabs-8458657?s=gh-awesome-ml-internships-2027) |
 | **T-Mobile** | Summer 2027 AI Engineering Intern | Overland Park, Kansas | 17h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-tmobile-external-REQ385419?s=gh-awesome-ml-internships-2027) |
