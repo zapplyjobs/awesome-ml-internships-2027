@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Invenergy** | Intern, Applied AI (Enterprise Analytics & AI) | Chicago, IL | 58m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1?utm_source=zapply) |
+| **Invenergy** | Intern, Applied AI (Enterprise Analytics & AI) | Chicago, IL | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1?utm_source=zapply) |
 | **Biogen** | Intern, Real World Data Analytics | Remote, USA | 1h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750?utm_source=zapply) |
 | **Tanium** | AI Data Scientist Intern - Summer 2027 | Durham, NC (Hybrid) | 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/tanium/jobs/8176472?utm_source=zapply) |
 | **Roblox** | \[2027\] Analytics Data Product Intern | San Mateo, CA, United States | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.roblox.com/jobs/8347779?gh_jid=8347779&utm_source=zapply) |
@@ -327,7 +327,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Invenergy** | Intern, Data Engineering (Operations Engineering) | Chicago, IL | 58m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1?utm_source=zapply) |
+| **Invenergy** | Intern, Data Engineering (Operations Engineering) | Chicago, IL | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1?utm_source=zapply) |
 | **National Interstate Insurance** | Technical Analyst Intern - Summer 2027 | Cincinnati, OH | 1h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015?utm_source=zapply) |
 | **Vertex Pharmaceuticals** | Summer 2027 Intern, Analytical Development Drug Substance Control Strategy | Boston, MA | First seen 10h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Analytical-Development-Drug-Substance-Control-Strategy_REQ-32003-1?utm_source=zapply) |
 | **Hitachi** | Industrial VLM & Knowledge AI Intern | Novi, Michigan, United States | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Industrial-VLM---Knowledge-AI-Intern_R0156118?utm_source=zapply) |
