@@ -16,7 +16,7 @@
 <p align="center">🚀 Live AI, machine learning, and data science internships for students, refreshed through the Zapply job pipeline.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI%20%26%20ML%20Internships-612-3FB950?style=flat&logo=briefcase" height="30" alt="AI & ML Internships">
+  <img src="https://img.shields.io/badge/AI%20%26%20ML%20Internships-613-3FB950?style=flat&logo=briefcase" height="30" alt="AI & ML Internships">
   <img src="https://img.shields.io/badge/Data%20Science%20%26%20Analytics-161-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Science & Analytics">
   <img src="https://img.shields.io/badge/Companies-212-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -344,12 +344,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **HPE** | HPE Labs - Quantum Computing Research Associate Intern | Milpitas, California, United... | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Quantum-Computing-Research-Associate-Intern_1218730?utm_source=zapply) |
 | **TerraPower** | AI Developer Intern | Bellevue, WA | 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009?utm_source=zapply) |
 | **Vertex Pharmaceuticals** | Summer Intern 2027, Chemistry/Chemical Biology | San Diego, CA | First seen 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/San-Diego-CA/Summer-Intern-2027--Chemistry-Chemical-Biology_REQ-32001-1?utm_source=zapply) |
+| **Moderna** | 2027 Co-Op, Technical Development | Norwood, Massachusetts,... | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/XMLNAME-2027-Co-Op--Technical-Development_R20404?utm_source=zapply) |
 | **KLA** | AI/ML Software Engineer - Intern | Ann Arbor, MI | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701-1?utm_source=zapply) |
 | **Lockheed Martin** | Data Engineer-Intern | Virtual Two, CO | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478360352?utm_source=zapply) |
 | **Lockheed Martin** | Data Engineer- Intern | Colorado Springs, CO | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478360115?utm_source=zapply) |
 | **Bloom Energy** | Procurement Data Analyst Intern | San Jose, California | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1?utm_source=zapply) |
 | **Red Bull** | 2027 Internship, Summer - Box Office | Harrison, NJ | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/RedBull/744000167091189?utm_source=zapply) |
-| **Freddie Mac** | Software Engineering and Data Intern - Summer 2027 | McLean, VA | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892?utm_source=zapply) |
 | **Genentech** | 2027 Summer Intern - AIBT CsCoE (Agentic AI for Drug Discovery) | South San Francisco | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT-CsCoE--Agentic-AI-for-Drug-Discovery-_202612-131832?utm_source=zapply) |
 | **Leidos** | Business Systems AI Intern | 6314 Remote/Teleworker US | 5d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199000?utm_source=zapply) |
 | **Microsoft** | Applied Sciences INTERN | United States | 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393556917519?utm_source=zapply) |
@@ -373,6 +373,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Bristol Myers Squibb** | Spatial Omics Data Platform & AI Agents Intern | Cambridge Crossing MA US | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335?utm_source=zapply) |
 | **Bristol Myers Squibb** | Agentic AI & Knowledge Graphs Intern | San Diego - CA - US | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/San-Diego---CA---US/Agentic-AI---Knowledge-Graphs-Intern_R1609333?utm_source=zapply) |
 | **Bristol Myers Squibb** | Summer Intern, Computational Genomics & Bioinformatics | Cambridge Crossing - MA - US | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Computational-Genomics---Bioinformatics_R1609292?utm_source=zapply) |
+| **Moderna** | 2027 Co-Op, Manufacturing Sciences & Technology (MS&T) | Norwood, Massachusetts, Drug... | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/XMLNAME-2027-Co-Op--Manufacturing-Sciences---Technology--MS-T-_R20250?utm_source=zapply) |
 | **Lilly USA** | Advanced Intelligence PhD Agentic AI for Manufacturing Internship | US, Indianapolis IN | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Agentic-AI-for-Manufacturing-Internship_R-116772?utm_source=zapply) |
 | **Lilly USA** | Advanced Intelligence PhD Quantum Computing Simulation Internship | US, Indianapolis IN | 1w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Quantum-Computing-Simulation-Internship_R-116775?utm_source=zapply) |
 | **CACI** | Finance Operations, Automation and AI Intern - Summer 2027 | Reston, VA, US | 1w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Reston-VA-US/Finance-Operations--Automation-and-AI-Intern---Summer-2027_335566-1?utm_source=zapply) |
@@ -426,7 +427,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **KLA** | Algorithm Engineering Intern | Ann Arbor, MI | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Algorithm-Engineering-Intern_2641512-1?utm_source=zapply) |
 | **QuEra Computing** | Intern, Quantum Calibrations, Quantum Computing Services | Boston, MA, USA | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/queracomputinginc/jobs/5490107008?utm_source=zapply) |
 | **HP Inc** | Business Intelligence and Infrastructure Analysts  Intern | Vancouver, Washington, United... | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Vancouver-Washington-United-States-of-America/Business-Intelligence-and-Infrastructure-Analysts--Intern_UNI4669-1?utm_source=zapply) |
-| **HPE** | People Care HR AI Agent - Process Improvement Project Management Intern | Spring, Texas, United States of... | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/People-Care-HR-AI-Agent---Process-Improvement-Project-Management-Intern_1212389?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -513,7 +513,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 612 current opportunities from 212 companies**
+**🎯 613 current opportunities from 212 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
