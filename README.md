@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **State Street** | Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027) | Boston Massachusetts | 21m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460?utm_source=zapply) |
+| **State Street** | Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027) | Boston Massachusetts | 28m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460?utm_source=zapply) |
 | **Lockheed Martin** | Computer Vision Summer Intern | Littleton, CO | 6h |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996478412396?utm_source=zapply) |
 | **Meta** | Research Scientist Intern, Soft Materials | Redmond, Washington, United States | 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.metacareers.com/profile/job_details/1086502401129423/?utm_source=zapply) |
 | **Proofpoint** | AI Engineer Intern | California | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/California/AI-Engineer-Intern-Role_R15172-1?utm_source=zapply) |
