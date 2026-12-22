@@ -327,7 +327,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Bosch Group** | AI/ML: Foundation Models - Intern | Sunnyvale, CA | 11h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/BoschGroup/744000168328399?utm_source=zapply) |
+| **Bosch Group** | AI/ML: Foundation Models - Intern | Sunnyvale, CA | 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/BoschGroup/744000168328399?utm_source=zapply) |
 | **Motional** | 2027 Research Engineering Intern – PhD – Infrastructure  (ML Evaluation) | Boston, Massachusetts, United... | 13h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://motional.com/open-positions/?gh_jid=8241034003&utm_source=zapply#/8241034003) |
 | **Vertex Pharmaceuticals** | Summer 2027 Intern, Analytical Development Drug Substance Control Strategy | Boston, MA | First seen 3d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Analytical-Development-Drug-Substance-Control-Strategy_REQ-32003-1?utm_source=zapply) |
 | **National Interstate Insurance** | Technical Analyst Intern - Summer 2027 | Cincinnati, OH | 4d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015?utm_source=zapply) |
