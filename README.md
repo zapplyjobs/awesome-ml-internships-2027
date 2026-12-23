@@ -325,7 +325,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Tesla** | Internship, Software Engineer, SI ML Platform (Summer 2027) | Palo Alto, CA, United States | First seen 8h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293008?utm_source=zapply) |
+| **Tesla** | Internship, Software Engineer, SI ML Platform (Summer 2027) | Palo Alto, CA, United States | First seen 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293008?utm_source=zapply) |
 | **Bosch Group** | Software Engineering Intern – Agentic AI Platform | Sunnyvale, CA | 19h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/BoschGroup/744000168532854?utm_source=zapply) |
 | **TD Synnex** | AI Pioneer Internship Program   Summer 2027 | Greenville, SC | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Greenville-SC/AI-Pioneer-Internship-Program---Summer-2027_R59324?utm_source=zapply) |
 | **NREL** | Graduate Intern (Spring) – Quantum Computing Emulation for Optimization | Golden, CO | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Spring----Quantum-Computing-Emulation-for-Optimization_R14727?utm_source=zapply) |
