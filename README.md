@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Adobe** | 2027 Intern - GTM AI Engineer Intern | San Jose | 26m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509?utm_source=zapply) |
+| **Adobe** | 2027 Intern - GTM AI Engineer Intern | San Jose | 33m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509?utm_source=zapply) |
 | **QuEra Computing** | Applied AI Engineer-Intern | Boston, MA, USA | 7h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008?utm_source=zapply) |
 | **Tesla** | Internship, Machine Learning Software Engineer, Information Security (Summer 2027) | Bellevue, WA, United States | First seen 22h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293242?utm_source=zapply) |
 | **Tesla** | Internship, Computer Vision Engineer, Cell Qualification (Summer 2027) | Palo Alto, CA, United States | First seen 22h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293236?utm_source=zapply) |
@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Motorola Solutions** | Data Scientist (Summer 2027 Internship) | Schaumburg, IL | 51m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914?utm_source=zapply) |
+| **Motorola Solutions** | Data Scientist (Summer 2027 Internship) | Schaumburg, IL | 58m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914?utm_source=zapply) |
 | **Biogen** | Intern, Real World Data Analytics | Remote, USA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750?utm_source=zapply) |
 | **Baxter International** | Associate Data Scientist Co-op | Skaneateles, NY | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://baxter.wd1.myworkdayjobs.com/baxter/job/Skaneateles-NY/Associate-Software-Engineer-Co-op_JR-207560-1?utm_source=zapply) |
 | **Nissan** | Customer Loyalty Data Analytics Intern - Franklin, TN - Summer 2027 | Franklin, Tennessee - United... | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433?utm_source=zapply) |
