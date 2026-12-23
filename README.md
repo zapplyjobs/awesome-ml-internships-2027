@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Tesla** | Internship, Machine Learning Software Engineer, Information Security (Summer 2027) | Bellevue, WA, United States | First seen 11h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293242?utm_source=zapply) |
-| **Tesla** | Internship, Computer Vision Engineer, Cell Qualification (Summer 2027) | Palo Alto, CA, United States | First seen 11h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293236?utm_source=zapply) |
+| **Tesla** | Internship, Machine Learning Software Engineer, Information Security (Summer 2027) | Bellevue, WA, United States | First seen 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293242?utm_source=zapply) |
+| **Tesla** | Internship, Computer Vision Engineer, Cell Qualification (Summer 2027) | Palo Alto, CA, United States | First seen 12h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293236?utm_source=zapply) |
 | **Waymo** | 2027 Summer Intern,  MS/PhD, Machine Learning Intern | Mountain View, California | 15h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.withwaymo.com/jobs?gh_jid=8508232&utm_source=zapply) |
 | **Intuitive** | Computer Vision Software Engineering Intern | Sunnyvale, CA | 18h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000168572679?utm_source=zapply) |
 | **AeroVironment** | Machine Learning Engineering Intern | Centreville, VA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://avav.wd1.myworkdayjobs.com/AVAV/job/Centreville-VA/Machine-Learning-Engineering-Intern_8941?utm_source=zapply) |
@@ -326,7 +326,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Tesla** | Internship, Software Engineer, SI ML Platform (Summer 2027) | Palo Alto, CA, United States | First seen 9h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293008?utm_source=zapply) |
+| **Tesla** | Internship, Software Engineer, SI ML Platform (Summer 2027) | Palo Alto, CA, United States | First seen 10h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.tesla.com/careers/search/job/293008?utm_source=zapply) |
 | **Bosch Group** | Software Engineering Intern – Agentic AI Platform | Sunnyvale, CA | 20h | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/BoschGroup/744000168532854?utm_source=zapply) |
 | **Tencent** | Researcher Intern | California-Palo Alto | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Researcher-Intern_R108545-1?utm_source=zapply) |
 | **NREL** | Graduate Intern (Spring) – Quantum Computing Emulation for Optimization | Golden, CO | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Spring----Quantum-Computing-Emulation-for-Optimization_R14727?utm_source=zapply) |
