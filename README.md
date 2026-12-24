@@ -176,7 +176,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Motorola Solutions** | Data Scientist (Summer 2027 Internship) | Schaumburg, IL | 6m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914?utm_source=zapply) |
+| **Motorola Solutions** | Data Scientist (Summer 2027 Internship) | Schaumburg, IL | 11m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914?utm_source=zapply) |
 | **AeroVironment** | Data Analytics and GenAI Intern | Simi Valley, CA | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513?utm_source=zapply) |
 | **AeroVironment** | Data Analytics and GenAI Intern | Albuquerque, NM | 1d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515?utm_source=zapply) |
 | **Biogen** | Intern, Real World Data Analytics | Remote, USA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750?utm_source=zapply) |
