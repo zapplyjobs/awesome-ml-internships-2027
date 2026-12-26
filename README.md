@@ -537,6 +537,6 @@ Questions or a different use? Open an issue. We say yes more often than not.
 
 ---
 
-**Last Updated**: December 25, 2026
+**Last Updated**: December 26, 2026
 
 </div>
