@@ -287,7 +287,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Microsoft** | Research Intern - Large Language Model Foundations | Redmond, Washington, United States | 39m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557168603?utm_source=zapply) |
+| **Microsoft** | Research Intern - Large Language Model Foundations | Redmond, Washington, United States | 49m | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557168603?utm_source=zapply) |
 | **ByteDance** | Research Intern (Frontier AI Systems) - 2027 Start (PhD) | San Jose, California | First seen 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7679894132806650165?utm_source=zapply) |
 | **ByteDance** | Applied Research Intern - AI Safety Security - Global Frontier Tech Recruitment Program - 2027... | San Jose, California | First seen 6d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://joinbytedance.com/search/7645070235035044101?utm_source=zapply) |
 | **NVIDIA** | Applied Physics ML Research Intern - Summer 2027 | US, CA, Santa Clara | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239?utm_source=zapply) |
@@ -325,7 +325,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Auto-Owners Insurance** | Predictive Modeler Intern - Summer 2027 | Lansing, MI | 13m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Predictive-Modeler-Intern---Summer-2022_R_3833?utm_source=zapply) |
+| **Auto-Owners Insurance** | Predictive Modeler Intern - Summer 2027 | Lansing, MI | 23m |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Predictive-Modeler-Intern---Summer-2022_R_3833?utm_source=zapply) |
 | **BMO** | Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks | Chicago, IL, USA | 1d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860-2?utm_source=zapply) |
 | **Genentech** | 2027 Summer Intern - Applied AI for In Vivo Scientific Workflows | South San Francisco | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248?utm_source=zapply) |
 | **BMO** | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL, USA | 2d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1?utm_source=zapply) |
