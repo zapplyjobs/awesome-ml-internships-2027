@@ -16,9 +16,9 @@
 <p align="center">🚀 Live AI, machine learning, and data science internships for students, refreshed through the Zapply job pipeline.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI%20%26%20ML%20Internships-577-3FB950?style=flat&logo=briefcase" height="30" alt="AI & ML Internships">
-  <img src="https://img.shields.io/badge/Data%20Science%20%26%20Analytics-145-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Science & Analytics">
-  <img src="https://img.shields.io/badge/Companies-210-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/AI%20%26%20ML%20Internships-575-3FB950?style=flat&logo=briefcase" height="30" alt="AI & ML Internships">
+  <img src="https://img.shields.io/badge/Data%20Science%20%26%20Analytics-144-2F81F7?style=flat&logo=briefcase" height="30" alt="Data Science & Analytics">
+  <img src="https://img.shields.io/badge/Companies-209-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -225,18 +225,17 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Graco** | Environment, Health and Safety (EHS) Data Analytics Intern | Dayton, Minnesota, USA | 4w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530?utm_source=zapply) |
 | **Honeywell** | Data Science Engineer (PhD Coop) | Atlanta, GA, United States | 4w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159328?utm_source=zapply) |
 | **Motorola Solutions** | Data Scientist Intern (Summer 2027 Internship Program) | Schaumburg, IL | 4w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024?utm_source=zapply) |
+| **Nelnet** | Intern - Data Analytics | Lincoln, NE | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---Data-Analytics_R23367?utm_source=zapply) |
+| **Arrowstreet Capital** | Quantitative Researcher Intern, Summer 2027 | Boston | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Researcher-Intern--Summer-2027_R1505?utm_source=zapply) |
 | **Lilly USA** | Campus - PhD Statistician Intern | US, Indianapolis IN | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Campus---PhD-Statistician-Intern_R-110150?utm_source=zapply) |
 | **Lumentum** | Internship - Data Science & Analytics | USA - CA - San Jose | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Data-Science---Analytics_20261771?utm_source=zapply) |
-| **National Interstate Insurance** | Predictive Analytics Intern - Summer 2027 | Cincinnati, OH | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Predictive-Analytics-Intern---Summer-2027_R9904?utm_source=zapply) |
 | **Tencent** | Data Science Intern | California-Palo Alto | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Data-Science-Intern_R108213?utm_source=zapply) |
-| **Nelnet** | Intern - Data Analytics | Lincoln, NE | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---Data-Analytics_R23367?utm_source=zapply) |
 | **FOX** | Summer 2027 FOX News Media Internship Program - Data Analytics - New York | New York, New York, USA | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Summer-2027-FOX-News-Media-Internship-Program---Data-Analytics---New-York_R50033981?utm_source=zapply) |
 | **Nissan** | Data Science Intern - Summer 2027 - Smyrna, TN | Smyrna, Tennessee - United... | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Smyrna-Tennessee---United-States-of-America/Data-Science-Intern---Summer-2027---Smyrna--TN_R00215331?utm_source=zapply) |
 | **Nissan** | Data Science Intern - Summer 2027 - Franklin, TN | Franklin, Tennessee - United... | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Data-Science-Intern---Summer-2027---Franklin--TN_R00214250?utm_source=zapply) |
 | **Campbell Soup Company** | Data Science Intern | USA - NJ - Camden | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://campbellsoup.wd5.myworkdayjobs.com/externalcareers_globalsite/job/USA---NJ---Camden/Data-Science-Intern_Req-65845?utm_source=zapply) |
 | **Campbell Soup Company** | Data Science Intern | USA - NJ - Camden | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://campbellsoup.wd5.myworkdayjobs.com/externalcareers_globalsite/job/USA---NJ---Camden/Data-Science-Intern_Req-65844?utm_source=zapply) |
 | **Vanguard** | College to Corporate IT Internship - Data Science (PA) | Malvern, PA | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Data-Science--PA-_181766?utm_source=zapply) |
-| **Arrowstreet Capital** | Quantitative Researcher Intern, Summer 2027 | Boston | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://arrowstreetcapital.wd5.myworkdayjobs.com/Campus_Careers/job/Boston/Quantitative-Researcher-Intern--Summer-2027_R1505?utm_source=zapply) |
 | **The Travelers Companies** | Data Science Leadership Development Program (DSLDP) Intern | CT Hartford | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1?utm_source=zapply) |
 | **Signet Jewelers** | Data Analytics Intern | Support | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Data-Analytics-Intern_REQ_84317?utm_source=zapply) |
 | **Signet Jewelers** | Data Analytics Intern | Support | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Data-Analytics-Intern_REQ_84318-1?utm_source=zapply) |
@@ -276,6 +275,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Zoox** | Data Science Intern \[Summer 2027\] | Foster City, CA | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97?utm_source=zapply) |
 | **Match Group** | Data Scientist Intern | San Francisco, California | 1mo |  | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/matchgroup/573621f6-9931-4e39-840a-1d04171be2ff?utm_source=zapply) |
 | **SageSure** | Data Science Product Analyst Intern | Fairfield, California, United... | 2026-10-27 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719503006&utm_source=zapply) |
+| **Hive Financial Systems** | Analytics Internship 2027 | Atlanta, Georgia | 2026-10-27 |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5277475007?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -325,7 +325,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | Visa | **Apply** |
 |---------|------|----------|--------|------|----------|
-| **Auto-Owners Insurance** | Predictive Modeler Intern - Summer 2027 | Lansing, MI | 2d |  | [<img src="images/apply.png" width="100" alt="Apply">](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Predictive-Modeler-Intern---Summer-2022_R_3833?utm_source=zapply) |
 | **BMO** | Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks | Chicago, IL, USA | 3d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860-2?utm_source=zapply) |
 | **Genentech** | 2027 Summer Intern - Applied AI for In Vivo Scientific Workflows | South San Francisco | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248?utm_source=zapply) |
 | **BMO** | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL, USA | 4d | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1?utm_source=zapply) |
@@ -351,8 +350,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **TerraPower** | AI Developer Intern | Bellevue, WA | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009?utm_source=zapply) |
 | **KLA** | AI/ML Software Engineer - Intern | Ann Arbor, MI | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701-1?utm_source=zapply) |
 | **Meta** | Research Science Intern - Optimization and ML | Redmond, Washington, United States | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://www.metacareers.com/profile/job_details/1209043004893414/?utm_source=zapply) |
-| **Red Bull** | 2027 Internship, Summer - Box Office | Harrison, NJ | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/RedBull/744000167091189?utm_source=zapply) |
 | **Bloom Energy** | Procurement Data Analyst Intern | San Jose, California | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1?utm_source=zapply) |
+| **Red Bull** | 2027 Internship, Summer - Box Office | Harrison, NJ | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/RedBull/744000167091189?utm_source=zapply) |
 | **Freddie Mac** | Software Engineering and Data Intern - Summer 2027 | McLean, VA | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892?utm_source=zapply) |
 | **Leidos** | Business Systems AI Intern | 6314 Remote/Teleworker US | 2w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Business-Systems-AI-Intern_R-00199000?utm_source=zapply) |
 | **Microsoft** | Applied Sciences INTERN | United States | 2w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393556917519?utm_source=zapply) |
@@ -362,8 +361,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lockheed Martin** | IT Health Digital Solutions / AI Intern | Fort Worth, TX | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477363194?utm_source=zapply) |
 | **Lockheed Martin** | AI Intern | Virtual Two, NJ | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://lockheedmartin.eightfold.ai/careers/job/996477615737?utm_source=zapply) |
 | **CACI** | Intelligence Analyst Intern - Summer 2027 | Remote | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/Remote-Any-State/Intelligence-Analyst-Intern---Summer-2027_335844?utm_source=zapply) |
-| **Intel** | SCPO Supply Chain Planning and AI Intern | California Folsom | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/SCPO-Supply-Chain-Planning-and-AI-Intern_JR0288879?utm_source=zapply) |
 | **Trimble** | AI Developer Intern | OH Dayton | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/AI-Developer-Intern_R58195?utm_source=zapply) |
+| **Intel** | SCPO Supply Chain Planning and AI Intern | California Folsom | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/SCPO-Supply-Chain-Planning-and-AI-Intern_JR0288879?utm_source=zapply) |
 | **Samsung Research America Internship** | 2027 Summer Intern, ML Research Engineer (AI Agent Security) | 665 Clyde Avenue, Mountain... | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002?utm_source=zapply) |
 | **Marmon Holdings** | AI Development Intern, Data Services Intern | Chicago, IL | 3w |  | [<img src="images/apply.png" width="100" alt="Apply">](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460?utm_source=zapply) |
 | **Zoox** | UX Researcher Intern, Rider Experience \[Summer 2027\] | Foster City, CA | 3w | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d?utm_source=zapply) |
@@ -425,6 +424,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lucid Motors** | Intern, AI/ML, Vehicle Infotainment, Summer 2027 | Newark, CA | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007&utm_source=zapply) |
 | **QuEra Computing** | Intern, Quantum Calibrations, Quantum Computing Services | Boston, MA, USA | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/queracomputinginc/jobs/5490107008?utm_source=zapply) |
 | **Vertiv** | AI Intern (Summer 2027) | Huntsville, AL, United States | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286620?utm_source=zapply) |
+| **Samsung Semiconductor** | Intern, Architecture Research Engineer (Agentic AI Workload Characterization) | San Jose, California, United States | 1mo | ✅ Sponsor | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -511,7 +511,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 577 current opportunities from 210 companies**
+**🎯 575 current opportunities from 209 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
